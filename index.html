@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TO DO LIST || SOKLEAP</title>
+    <link
+      rel="shortcut icon"
+      href="https://i.pinimg.com/736x/64/47/5f/64475f3db218b16b5eb419e1d6ea56f8.jpg"
+      type="image/x-icon"
+    />
+    <link
+      rel="stylesheet"
+      href="./dist/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div
+      class="vh-100 w-100 d-flex justify-content-center align-items-center" style="background-image: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"
+    >
+      <div
+        class="col-10 col-md-6 col-lg-6 h-50 rounded-4 d-flex flex-column" style="background-image: linear-gradient(-225deg, #5270c4 0%, #B19FFF 48%, #ECA1FE 100%);border: 2px solid white; box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.507);"
+      >
+        <div class="mt-3 mb-4">
+          <h2 class="text-center">To-Do List📓</h2>
+        </div>
+        <div class="d-flex justify-content-center">
+          <form
+            action=""
+            class="d-flex flex-wrap flex-lg-nowrap col-10 col-md-11 gap-2"
+          >
+            <input
+              type="text"
+              class="form-control"
+              placeholder="Write Somethings..."
+              id="input-task"
+            />
+            <button type="submit" class="btn btn-primary col-12 col-lg-3" onclick="AddTask(event)">
+              Add Task
+            </button>
+          </form>
+        </div>
+        <div
+          class="d-flex justify-content-center mt-3 h-100 no-scrollbar"
+          style="overflow-y: scroll"
+        >
+          <div class="col-10 col-md-11 position-relative">
+            <ul class="list-group" style="list-style: none" id="list-container">
+                <!-- <li class="list-group-items uncheck">Happy Khmer New Year<span class="text-danger remove">X</span></li>
+                <li class="list-group-items check">Happy Khmer New Year</li> -->
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- script -->
+    <script src="./js/script.js"></script>
+    <script src=".dist/js/bootstrap.min.js"></script>
+  </body>
+</html>
